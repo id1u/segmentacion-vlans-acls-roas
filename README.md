@@ -20,8 +20,6 @@ Aplicar principios de **mínimo privilegio** y **segmentación de red** para red
 - **Switch:** Cisco Catalyst 2960 (`2960-24TT`) con puertos de acceso asignados por VLAN y enlace troncal hacia el router.
 - **Hosts de prueba:** Equipos terminales distribuidos en cada VLAN para validar enrutamiento y filtrado.
 
-> Coloca tus capturas en una carpeta `screenshots/` dentro del repositorio y ajusta las rutas si cambias los nombres de archivo.
-
 ```text
 [Router 2911 - Gi0/0.10, .20, .30, .40 (802.1Q + ACLs)]
                      |
